@@ -5,9 +5,10 @@
 #   2. Save it in this repository as an Actions secret named METRICS_TOKEN.
 #   3. Run this workflow once by hand (Actions tab > Metrics > Run workflow).
 #
-# Each step writes one SVG into ./metrics/ and commits it. A step that fails does
+# Each step writes one SVG into ./metrics/ and commits it. A render that fails does
 # not stop the others, and (plugins_errors_fatal) a broken render is never
-# committed over the last good one.
+# committed over the last good one. The run itself still turns red if any render
+# failed, so a failure is never hidden behind a green check.
 
 name: Metrics
 
@@ -31,9 +32,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Check METRICS_TOKEN
+        id: preflight
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -z "$METRICS_TOKEN" ]; then
+            echo "::error title=METRICS_TOKEN is missing::Add a personal access token as an Actions secret named METRICS_TOKEN (repo Settings > Secrets and variables > Actions), then re-run this workflow."
+            exit 1
+          fi
+
       # 1. Overview card: profile header, recent activity, community, repositories,
       #    lines of code changed and achievements.
       - name: Overview
+        id: overview
         uses: lowlighter/metrics@latest
         continue-on-error: true
         with:
@@ -62,6 +74,7 @@ jobs:
       # 2. Terminal card: languages and the full-year contribution calendar,
       #    drawn as a shell session to match the README's terminal theme.
       - name: Terminal
+        id: terminal
         uses: lowlighter/metrics@latest
         continue-on-error: true
         with:
@@ -82,6 +95,7 @@ jobs:
 
       # 3. Habits card: commit activity by hour of day and day of week.
       - name: Habits
+        id: habits
         uses: lowlighter/metrics@latest
         continue-on-error: true
         with:
@@ -98,3 +112,18 @@ jobs:
           plugin_habits_facts: yes
           plugin_habits_charts: yes
           plugin_habits_trim: yes
+
+      - name: Fail if any render failed
+        if: always() && steps.preflight.outcome == 'success'
+        env:
+          OVERVIEW: ${{ steps.overview.outcome }}
+          TERMINAL: ${{ steps.terminal.outcome }}
+          HABITS: ${{ steps.habits.outcome }}
+        run: |
+          echo "overview=$OVERVIEW terminal=$TERMINAL habits=$HABITS"
+          for outcome in "$OVERVIEW" "$TERMINAL" "$HABITS"; do
+            if [ "$outcome" != "success" ]; then
+              echo "::error title=Metrics render failed::At least one render failed. Open the step logs above for the reason."
+              exit 1
+            fi
+          done
