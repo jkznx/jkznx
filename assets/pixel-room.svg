@@ -27,8 +27,7 @@
   <text x="14" y="54" font-size="10.5" font-weight="700" fill="#B7E778">Plongmai</text>
   <text x="14" y="66" font-size="4.4" fill="#cfc9d8">Computer Engineer</text>
   <text x="14" y="72" font-size="4.4" fill="#8f8a9c">systems · networks · security</text>
-  <text x="14" y="88" font-size="3.8" fill="#AE75DA">&gt; reliable systems, calm under pressure</text>
-  <rect x="94" y="85" width="2" height="4" fill="#AE75DA"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite" /></rect>
+  <text x="14" y="88" font-size="3.8" fill="#AE75DA">&gt; reliable systems, calm under pressure<tspan fill="#B7E778">█<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite" /></tspan></text>
 
   <!-- window with night sky -->
   <rect x="146" y="12" width="44" height="34" fill="#AE75DA" fill-opacity=".55" />
