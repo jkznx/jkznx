@@ -19,6 +19,10 @@
 
 ### ◇ &nbsp;toolkit
 
+<p align="center">
+  <img src="./assets/room-toolkit.svg" alt="Pixel-art workbench with a pegboard of tools, an ESP32 board, a laptop and the cat on a toolbox" width="100%" />
+</p>
+
 <p align="left">
   <img src="https://i.icoziv.workers.dev/icons?i=html,css,js,typescript,react,nextjs,nodejs,python,powershell,pytorch,mlflow,jupyter,tailwind,cloudflare,vercel,figma,git,github,vscode,windows,ubuntu,postgres,redis,fastapi,linux,flask" alt="tech stack" />
   <img src="https://skillicons.dev/icons?i=linux,fastapi,postgres,redis,c,cpp,git,docker,kubernetes&theme=dark" alt="Linux, FastAPI, PostgreSQL, Redis, C, C++, Git, Docker, Kubernetes" />
@@ -50,6 +54,10 @@
 
 ### ◇ &nbsp;field log
 
+<p align="center">
+  <img src="./assets/room-field-log.svg" alt="Pixel-art night-shift desk with a SIEM monitor, a runbook, a #6 trophy and the cat asleep by the keyboard" width="100%" />
+</p>
+
 **System Engineer** · Anyware Communication Co., Ltd.<br />
 <sub>Deployed and supported network devices and servers; reduced downtime through practical troubleshooting; prepared diagrams and operational handbooks.</sub>
 
@@ -66,6 +74,10 @@
 
 ### ◇ &nbsp;expeditions
 
+<p align="center">
+  <img src="./assets/room-expeditions.svg" alt="Pixel-art map room with a seven-stop route, a shelf of seven project cartridges and the cat in a box" width="100%" />
+</p>
+
 | | Build | Terrain | |
 | --- | --- | --- | --- |
 | 01 | **Cat Coup** | Cat-themed online multiplayer bluffing game with private room codes and social deception gameplay | [open ↗](https://github.com/jkznx/cat-coup-project-for-fun) |
@@ -81,6 +93,10 @@
 ### ◇ &nbsp;contribution city
 
 <p align="center">
+  <img src="./assets/room-contribution-city.svg" alt="Pixel-art window over a night skyline with the cat watching from the sill" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/contribution-city.svg" alt="The last year of contributions drawn as an isometric city, one tower per day, taller for busier days" width="100%" />
 </p>
 
@@ -89,6 +105,10 @@
 <br />
 
 ### ◇ &nbsp;base camp
+
+<p align="center">
+  <img src="./assets/room-base-camp.svg" alt="Pixel-art living room with a say hi neon sign, a mailbox and the cat asleep on the couch" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jukrachai-plongmai-158533392/"><img src="https://img.shields.io/badge/LinkedIn-AE75DA?style=for-the-badge&logo=linkedin&logoColor=050505" alt="Jukrachai on LinkedIn" /></a>
