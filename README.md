@@ -58,6 +58,11 @@
   <img src="./assets/room-field-log.svg" alt="Pixel-art night-shift desk with a SIEM monitor, a runbook, a #6 trophy and the cat asleep by the keyboard" width="100%" />
 </p>
 
+**Internship Engineer** · M tech (M Solution Thailand)<br />
+<sub>Co-operative Internship · Nov 2026 - Mar 2027</sub>
+
+<br />
+
 **System Engineer** · Anyware Communication Co., Ltd.<br />
 <sub>Deployed and supported network devices and servers; reduced downtime through practical troubleshooting; prepared diagrams and operational handbooks.</sub>
 
