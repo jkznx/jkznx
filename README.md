@@ -42,7 +42,7 @@
 | --- | --- |
 | AI Ecosystem Workspace | FastAPI, Pydantic, SQLAlchemy, arq workers, PostgreSQL, Redis, MinIO, Label Studio, Uvicorn, Docker Compose |
 | Systems and cloud | Linux, Docker, Kubernetes, Git, Google Cloud, Alibaba Cloud, deployment workflows |
-| Networks and defence | Cisco Packet Tracer, Cisco Catalyst, Cisco Prime, Wireshark, Xshell, TCP/IP, Wazuh, Suricata, SIEM monitoring, incident response |
+| Networks and defence | Cisco Packet Tracer, Cisco Catalyst, Cisco Prime, Wireshark, Xshell, TCP/IP, Netskope, Vectra AI, Silverfort, Check Point, SentinelOne, Wazuh, Suricata, SIEM monitoring, incident response |
 | Software and data | Python, C/C++, Assembly, SQL, HTML, CSS, JavaScript, React, machine learning |
 | Computer vision and ML | CVAT data annotation, Label Studio, Hugging Face, model experimentation, dataset workflows |
 | Embedded systems | ESP32, Arduino Uno, ODROID, sensor-connected prototypes |
@@ -59,7 +59,8 @@
 </p>
 
 **Internship Engineer** · M tech (M Solution Thailand)<br />
-<sub>Co-operative Internship · Nov 2026 - Mar 2027</sub>
+<sub>Co-operative Internship · Nov 2026 - Mar 2027</sub><br />
+<sub>Learning enterprise security operations and product workflows across Netskope, Vectra AI, Silverfort, Check Point, and SentinelOne, including cloud and network security, identity protection, threat detection, and endpoint security.</sub>
 
 <br />
 
