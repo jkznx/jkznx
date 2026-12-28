@@ -60,7 +60,13 @@
 
 **Internship Engineer** · M tech (M Solution Thailand)<br />
 <sub>Co-operative Internship · Nov 2026 - Mar 2027</sub><br />
-<sub>Learning enterprise security operations and product workflows across Netskope, Vectra AI, Silverfort, Check Point, and SentinelOne, including cloud and network security, identity protection, threat detection, and endpoint security.</sub>
+<sub>Learning enterprise security operations and product workflows across the following platforms:</sub>
+
+- **Netskope** — SSE/SASE platform for securing access to cloud applications and web traffic. It applies CASB controls, SWG filtering, ZTNA, and DLP to inspect activity, prevent data loss, and enforce access policies.
+- **Vectra AI** — Network Detection and Response platform that analyzes network, identity, and cloud behavior. It detects attacker techniques, correlates suspicious activity, and prioritizes incidents for faster SOC investigation.
+- **Silverfort** — Identity security platform that protects users and resources across identity providers, Active Directory, databases, file shares, and legacy systems. It adds risk-based MFA and access controls that are otherwise difficult to protect.
+- **Check Point** — Network security and threat-prevention platform using next-generation firewalls and unified security management. It protects users, applications, cloud workloads, and data through firewall, IPS, VPN, and zero-trust controls.
+- **SentinelOne** — Endpoint security and XDR platform that uses AI-based prevention and behavioral detection to stop malware, ransomware, and attacks across devices. It also supports investigation, threat hunting, response, and automated remediation.
 
 <br />
 
